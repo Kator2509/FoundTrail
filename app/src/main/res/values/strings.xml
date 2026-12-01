@@ -1,3 +1,7 @@
 <resources>
-    <string name="app_name">FoundTrail</string>
+    <string name="app_name">Поиск рейсов</string>
+    <string name="search_hint">Введите код IATA или название аэропорта</string>
+    <string name="clear">Очистить</string>
+    <string name="enter_airport">Введите аэропорт для поиска рейсов</string>
+    <string name="no_results">Рейсы не найдены</string>
 </resources>

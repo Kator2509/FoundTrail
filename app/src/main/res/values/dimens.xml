@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="screen_padding_half">8dp</dimen>
+    <dimen name="screen_padding_double">24dp</dimen>
+
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_padding">12dp</dimen>
+
+    <dimen name="input_corner_radius">12dp</dimen>
+    <dimen name="input_padding_horizontal">16dp</dimen>
+    <dimen name="input_padding_vertical">12dp</dimen>
+
+    <dimen name="item_padding">12dp</dimen>
+    <dimen name="item_margin">8dp</dimen>
+    <dimen name="item_icon_size">48dp</dimen>
+    <dimen name="item_icon_margin_end">12dp</dimen>
+    <dimen name="item_divider_height">1dp</dimen>
+
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="button_corner_radius">24dp</dimen>
+    <dimen name="button_padding_horizontal">24dp</dimen>
+    <dimen name="button_icon_size">24dp</dimen>
+
+    <dimen name="text_title_large">22sp</dimen>
+    <dimen name="text_title">18sp</dimen>
+    <dimen name="text_title_small">16sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_body_small">13sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+
+    <dimen name="text_margin_top">4dp</dimen>
+    <dimen name="text_margin_top_medium">8dp</dimen>
+    <dimen name="text_margin_top_large">16dp</dimen>
+
+    <dimen name="suggestions_max_height">240dp</dimen>
+    <dimen name="suggestions_elevation">8dp</dimen>
+    <dimen name="suggestions_corner_radius">12dp</dimen>
+    <dimen name="suggestions_item_padding">12dp</dimen>
+
+    <dimen name="favorite_icon_size">24dp</dimen>
+    <dimen name="favorite_button_size">48dp</dimen>
+
+    <dimen name="status_text_margin_top">8dp</dimen>
+    <dimen name="status_text_size">14sp</dimen>
+    <dimen name="empty_state_icon_size">64dp</dimen>
+    <dimen name="empty_state_margin_top">32dp</dimen>
+</resources>
